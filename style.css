@@ -1,0 +1,1120 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #081b29;
+    color: white;
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+section{
+    padding: 80px 10%;
+}
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #081b29;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: #00abf0;
+    cursor: pointer;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #00abf0;
+}
+/* =========================
+   MOBILE NAVBAR
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+        white-space: nowrap;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px 14px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+/* =========================
+   TABLET NAVBAR FIX
+========================= */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .logo {
+        font-size: 24px;
+        white-space: nowrap;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+}
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img{
+    width: 380px;
+    height: 430px;
+    object-fit: contain;
+    background: #081b29;
+    border-radius: 15px;
+    border: 5px solid #00abf0;
+    box-shadow: 0 0 30px rgba(0, 171, 240, 0.5);
+    transition: 0.4s;
+}
+
+.hero-image img:hover{
+    transform: scale(1.05);
+}
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.btn,
+.btn2{
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 15px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn{
+    background: #00abf0;
+    color: #081b29;
+}
+
+.btn:hover{
+    background: #0095d9;
+    transform: translateY(-3px);
+}
+
+.btn2{
+    background: #1d4ed8;
+    color: white;
+}
+
+.btn2:hover{
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about{
+    padding: 80px 10%;
+}
+
+.about-content{
+    width: 100%;
+}
+
+.about-content h2{
+    font-size: 42px;
+    color: #00abf0;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-content p{
+    font-size: 18px;
+    color: #d1d5db;
+    line-height: 1.8;
+    text-align: justify;
+}/* =========================
+   EDUCATION SECTION
+========================= */
+
+#education {
+    padding: 80px 8%;
+    background: #0b1220;
+}
+
+
+/* ===== EDUCATION HEADING ===== */
+
+#education .section-title {
+    text-align: left;
+
+    color: #00cfff;
+
+    font-size: 36px;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   EDUCATION BOX
+========================= */
+
+#education .edu-box {
+    max-width: 1000px;
+
+    margin: 0 auto 25px auto;
+
+    padding: 28px 30px;
+
+    background: #111c26;
+
+    border: 1px solid #1d3948;
+
+    border-left: 4px solid #00cfff;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(0, 207, 255, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+
+/* ===== HOVER EFFECT ===== */
+
+#education .edu-box:hover {
+    transform: translateY(-5px);
+
+    border-color: #00cfff;
+
+    box-shadow: 0 10px 25px rgba(0, 207, 255, 0.12);
+}
+
+
+/* =========================
+   EDUCATION HEADINGS
+========================= */
+
+#education .edu-box h3 {
+    color: #00cfff;
+
+    font-size: 23px;
+
+    margin-bottom: 8px;
+}
+
+
+#education .edu-box h4 {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   EDUCATION TEXT
+========================= */
+
+#education .edu-box p {
+    color: #d1d5db;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin-bottom: 6px;
+}
+
+
+/* ===== LAST PARAGRAPH ===== */
+
+#education .edu-box p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    #education {
+        padding: 60px 5%;
+    }
+
+    #education .section-title {
+        font-size: 30px;
+
+        margin-bottom: 30px;
+    }
+
+    #education .edu-box {
+        padding: 22px;
+
+        margin-bottom: 20px;
+    }
+
+    #education .edu-box h3 {
+        font-size: 21px;
+    }
+
+    #education .edu-box h4 {
+        font-size: 17px;
+    }
+
+    #education .edu-box p {
+        font-size: 14px;
+    }
+}
+/* =========================
+   SKILLS SECTION
+========================= */
+
+#skills {
+    padding: 80px 8%;
+    background: #0b1220;
+}
+
+
+/* ===== SKILLS HEADING ===== */
+
+#skills .section-title {
+    text-align: left;
+    color: #00cfff;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   SKILLS CONTAINER
+========================= */
+
+#skills .skills-container {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* =========================
+   SKILL BOX
+========================= */
+
+#skills .skill-box {
+    background: #111c26;
+
+    border: 1px solid #1d3948;
+    border-left: 4px solid #00cfff;
+
+    border-radius: 12px;
+
+    padding: 25px 28px;
+
+    box-shadow: 0 5px 18px rgba(0, 207, 255, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+
+/* ===== HOVER EFFECT ===== */
+
+#skills .skill-box:hover {
+    transform: translateY(-6px);
+
+    border-color: #00cfff;
+
+    box-shadow: 0 10px 25px rgba(0, 207, 255, 0.14);
+}
+
+
+/* =========================
+   SKILL TITLE
+========================= */
+
+#skills .skill-box h3 {
+    color: #00cfff;
+
+    font-size: 21px;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   SKILL ITEMS
+========================= */
+
+#skills .skill-box p {
+    display: inline-block;
+
+    background: #182630;
+
+    color: #d1d5db;
+
+    border: 1px solid #315363;
+
+    padding: 7px 13px;
+
+    margin: 5px 5px 5px 0;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ===== SKILL ITEM HOVER ===== */
+
+#skills .skill-box p:hover {
+    color: #00cfff;
+
+    border-color: #00cfff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   SOFT SKILLS BOX
+   (HTML mein container ke bahar hai)
+========================= */
+
+#skills > .skill-box {
+    max-width: 1000px;
+
+    margin: 25px auto 0 auto;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    #skills {
+        padding: 60px 5%;
+    }
+
+    #skills .section-title {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    #skills .skills-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #skills .skill-box {
+        padding: 22px;
+    }
+
+    #skills .skill-box h3 {
+        font-size: 20px;
+    }
+
+    #skills .skill-box p {
+        font-size: 13px;
+        padding: 6px 11px;
+    }
+}
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects-section {
+    padding: 80px 8%;
+    background: #0b1220;
+}
+
+
+/* ===== PROJECT CONTAINER ===== */
+
+.projects-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* ===== PROJECT HEADING ===== */
+
+.projects-container h2 {
+    text-align: left;
+    color: #00cfff;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+
+/* ===== PROJECT SUBTITLE ===== */
+
+.projects-subtitle {
+    color: #b8c4cc;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   PROJECT GRID
+========================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card {
+    background: #111c26;
+    border: 1px solid #1d3948;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition: all 0.35s ease;
+
+    box-shadow: 0 5px 20px rgba(0, 207, 255, 0.08);
+}
+
+
+/* ===== CARD HOVER ===== */
+
+.project-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #00cfff;
+
+    box-shadow:
+        0 12px 30px rgba(0, 207, 255, 0.18);
+}
+
+
+/* =========================
+   PROJECT IMAGE
+========================= */
+
+.project-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+
+    background: #182630;
+}
+
+
+/* ===== IMAGE ===== */
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.45s ease;
+}
+
+
+/* ===== IMAGE HOVER ZOOM ===== */
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   PROJECT CONTENT
+========================= */
+
+.project-content {
+    padding: 25px;
+}
+
+
+/* ===== PROJECT TITLE ===== */
+
+.project-content h3 {
+    color: #00cfff;
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+
+    line-height: 1.3;
+}
+
+
+/* ===== PROJECT DESCRIPTION ===== */
+
+.project-content p {
+    color: #d1d5db;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   TECHNOLOGY TAGS
+========================= */
+
+.project-tech {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+/* ===== TECH TAG ===== */
+
+.project-tech span {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    border: 1px solid #315363;
+
+    border-radius: 20px;
+
+    background: #182630;
+
+    color: #00cfff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ===== TAG HOVER ===== */
+
+.project-tech span:hover {
+    background: #00cfff;
+
+    color: #07131b;
+
+    border-color: #00cfff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 250px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .projects-section {
+        padding: 60px 5%;
+    }
+
+    .projects-container h2 {
+        font-size: 30px;
+    }
+
+    .projects-subtitle {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 20px;
+    }
+
+    .project-content p {
+        font-size: 14px;
+    }
+
+    .project-image {
+        height: 210px;
+    }
+}
+
+
+/* =====================================================
+   CONTACT SECTION
+===================================================== */
+
+.contact-section {
+    padding: 80px 8% !important;
+    background-color: #0b1220 !important;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CONTACT HEADING
+===================================================== */
+
+.contact-section h2 {
+    text-align: left !important;
+    color: #00cfff !important;
+    font-size: 36px !important;
+    margin: 0 0 40px 0 !important;
+}
+
+
+/* =====================================================
+   CONTACT INFORMATION
+===================================================== */
+
+.contact-section .contact-info {
+    width: 100% !important;
+    max-width: 1100px !important;
+
+    margin: 0 0 40px 0 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+
+    gap: 20px !important;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CONTACT INFORMATION CARDS
+===================================================== */
+
+.contact-section .contact-item {
+    flex: 1 1 0 !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+
+    background: #111c26 !important;
+
+    border: 1px solid #1d3948 !important;
+
+    border-radius: 12px !important;
+
+    padding: 22px 18px !important;
+
+    text-align: center !important;
+
+    box-sizing: border-box !important;
+
+    transition: all 0.3s ease !important;
+}
+
+
+/* Card Hover */
+
+.contact-section .contact-item:hover {
+    transform: translateY(-5px) !important;
+
+    border-color: #00cfff !important;
+
+    box-shadow: 0 8px 20px rgba(0, 207, 255, 0.12) !important;
+}
+
+
+/* =====================================================
+   CONTACT CARD HEADING
+===================================================== */
+
+.contact-section .contact-item h3 {
+    color: #00cfff !important;
+
+    font-size: 19px !important;
+
+    margin: 0 0 12px 0 !important;
+}
+
+
+/* =====================================================
+   CONTACT CARD TEXT
+===================================================== */
+
+.contact-section .contact-item p {
+    margin: 0 !important;
+
+    color: #d1d5db !important;
+
+    font-size: 14px !important;
+
+    line-height: 1.5 !important;
+
+    overflow-wrap: anywhere !important;
+
+    word-break: break-word !important;
+}
+
+
+/* =====================================================
+   CONTACT LINKS
+===================================================== */
+
+.contact-section .contact-item a {
+    color: #d1d5db !important;
+
+    text-decoration: none !important;
+
+    font-size: 14px !important;
+
+    overflow-wrap: anywhere !important;
+
+    word-break: break-word !important;
+
+    transition: color 0.3s ease !important;
+}
+
+
+.contact-section .contact-item a:hover {
+    color: #00cfff !important;
+}
+
+
+/* =====================================================
+   CONTACT FORM BOX
+===================================================== */
+
+.contact-section .contact-form {
+    width: 60% !important;
+
+    max-width: 700px !important;
+
+    margin: 0 auto !important;
+
+    padding: 35px !important;
+
+    background: #111c26 !important;
+
+    border: 1px solid #1d3948 !important;
+
+    border-radius: 12px !important;
+
+    box-shadow: 0 5px 20px rgba(0, 207, 255, 0.10) !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =====================================================
+   CONTACT FORM
+===================================================== */
+
+.contact-section .contact-form form {
+    width: 100% !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: stretch !important;
+
+    gap: 18px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =====================================================
+   INPUTS + TEXTAREA
+===================================================== */
+
+.contact-section .contact-form input,
+.contact-section .contact-form textarea {
+
+    display: block !important;
+
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    padding: 15px !important;
+
+    border: 1px solid #315363 !important;
+
+    border-radius: 8px !important;
+
+    background: #182630 !important;
+
+    color: #ffffff !important;
+
+    font-size: 16px !important;
+
+    font-family: inherit !important;
+
+    outline: none !important;
+}
+
+
+/* =====================================================
+   TEXTAREA
+===================================================== */
+
+.contact-section .contact-form textarea {
+    min-height: 150px !important;
+
+    resize: vertical !important;
+}
+
+
+/* =====================================================
+   PLACEHOLDER
+===================================================== */
+
+.contact-section .contact-form input::placeholder,
+.contact-section .contact-form textarea::placeholder {
+
+    color: #b5c1c8 !important;
+
+    opacity: 1 !important;
+}
+
+
+/* =====================================================
+   INPUT FOCUS
+===================================================== */
+
+.contact-section .contact-form input:focus,
+.contact-section .contact-form textarea:focus {
+
+    border-color: #00cfff !important;
+
+    box-shadow: 0 0 6px rgba(0, 207, 255, 0.25) !important;
+}
+
+
+/* =====================================================
+   SEND MESSAGE BUTTON
+===================================================== */
+
+.contact-section .contact-form button {
+
+    display: block !important;
+
+    width: fit-content !important;
+
+    align-self: center !important;
+
+    background: #00cfff !important;
+
+    color: #07131b !important;
+
+    border: none !important;
+
+    padding: 12px 35px !important;
+
+    border-radius: 8px !important;
+
+    cursor: pointer !important;
+
+    font-size: 16px !important;
+
+    font-weight: 600 !important;
+
+    transition: all 0.3s ease !important;
+}
+
+
+.contact-section .contact-form button:hover {
+
+    background: #00b8e6 !important;
+
+    transform: translateY(-2px) !important;
+}
+
+
+//* =========================
+   FOOTER SECTION
+========================= */
+
+.footer {
+    background: #111c26;
+
+    color: #d1d5db;
+
+    text-align: center;
+
+    padding: 30px 10%;
+
+    border-top: 2px solid #00cfff;
+
+    box-shadow: 0 -5px 20px rgba(0, 207, 255, 0.05);
+}
+
+
+/* ===== FOOTER TEXT ===== */
+
+.footer p {
+    margin: 8px 0;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* ===== NAME / HIGHLIGHT ===== */
+
+.footer strong {
+    color: #00cfff;
+
+    font-weight: 600;
+}
+
+
+/* ===== FOOTER LINK ===== */
+
+.footer a {
+    color: #00cfff;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+.footer a:hover {
+    color: #ffffff;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 25px 5%;
+    }
+
+    .footer p {
+        font-size: 14px;
+    }
+}
